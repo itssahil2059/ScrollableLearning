@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#101018">
+
+    <TextView
+        android:id="@+id/notesTitleTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notes for this video"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/videoInfoTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="(Current learning chunk)"
+        android:textSize="12sp"
+        android:textColor="#CCCCCC"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/notesEditText"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:hint="Write your key points, formulas, definitions, or questions here..."
+        android:inputType="textMultiLine"
+        android:minLines="6"
+        android:gravity="top|start"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text" />
+
+    <Button
+        android:id="@+id/saveNotesButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save notes"
+        android:textAllCaps="false"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F6FB"
+    android:padding="16dp">
+
+    <!-- Top bar with title and New Project button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingTop="28dp"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/homeTitleTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Scrollable Learning"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="#222222" />
+
+        <Button
+            android:id="@+id/newProjectButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ New"
+            android:textAllCaps="false" />
+    </LinearLayout>
+
+    <!-- Content area -->
+    <LinearLayout
+        android:id="@+id/noProjectContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No active project yet"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start your first learning session."
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/startFirstProjectButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start new learning project"
+            android:textAllCaps="false" />
+    </LinearLayout>
+
+    <!-- Container when there IS an active project -->
+    <LinearLayout
+        android:id="@+id/currentProjectContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/currentProjectLabelTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Continue where you left off"
+            android:textSize="16sp"
+            android:textColor="#555555"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/currentProjectTitleTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Project Title Here"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/continueProjectButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Continue learning"
+            android:textAllCaps="false"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/currentProjectNoteTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="(We’ll add progress, timers, etc. here later)"
+            android:textSize="12sp"
+            android:textColor="#777777"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+</LinearLayout>
